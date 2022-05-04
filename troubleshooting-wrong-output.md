@@ -7,4 +7,4 @@
 <img width="522" alt="Screenshot 2022-05-04 at 16 05 23" src="https://user-images.githubusercontent.com/44359186/166698517-b13563f2-aab6-4e3c-bb45-f3683ba10457.png">
 
 6. change input to "Tian14_ResTarget", error is still huge ~1e7 and stops after 6 iterations
-
+7. change input to "Tian15_inVitroHeLa", error is still huge ~2e7 and did not converge after 10 iterations
