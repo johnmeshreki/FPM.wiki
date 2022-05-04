@@ -1,3 +1,5 @@
 1. check input parameters in test_setup() to be same as txt file with data (done!)
 2. display img in for loop over images (after sorting), checked m=128 (done!)
 3. change Bkg threshold to what was commented out (done!)
+4. uncomment start L100 in main.m (done!)
+5. define processing ROI: Np = 344; increasing it to (1024 or 2048) increase brightness & gives a structure to I(:,:,128) (done!)
