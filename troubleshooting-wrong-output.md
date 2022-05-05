@@ -7,9 +7,11 @@
 7. define processing ROI: Np = 344; increasing it to (1024 (bottom) or 2048(top)) while nstart = [100,100] increases the crop/batch size & gives a brighter structure of the image I(:,:,128) 
 
 **default**
+
 <img width="754" alt="Screenshot 2022-05-05 at 14 24 02" src="https://user-images.githubusercontent.com/44359186/166922271-05898469-7c7c-4c96-af40-11bda9a8380c.png">
 
 **increased**
+
 <img width="754" alt="Screenshot 2022-05-05 at 14 22 57" src="https://user-images.githubusercontent.com/44359186/166922053-000a5799-5068-45af-a325-471c41e319fa.png">
 
 error however is still huge!
