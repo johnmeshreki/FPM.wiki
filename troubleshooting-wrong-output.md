@@ -42,7 +42,10 @@ the order of LED is changed, for ex: original_index==128 becomes new_index==5 af
 
 ## c- after BKG subtraction (called denoising), i.e. the Ithresh_reorder, index and image are the same as previous step
 
-## **d- the image given as input to the AlterMin function look as expected!**
+## 
+```diff
+- text in red d- the image given as input to the AlterMin function look as expected!
+```
 
  
 
