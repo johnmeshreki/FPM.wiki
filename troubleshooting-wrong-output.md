@@ -14,7 +14,9 @@
 
 <img width="754" alt="Screenshot 2022-05-05 at 14 22 57" src="https://user-images.githubusercontent.com/44359186/166922053-000a5799-5068-45af-a325-471c41e319fa.png">
 
-error however is still huge!
+- This looks like the default output in **Fourier** domain, despite it is actually a real image!!!
+
+- error is still huge!
 
 8. LED indices:
 
