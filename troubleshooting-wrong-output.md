@@ -17,6 +17,8 @@
 error however is still huge!
 
 8. LED indices:
+
 starting at L111: % reorder LED indices based on illumination NA
+
 the order of LED is changed, for ex: original_index==128 becomes new_index==5 after reordering!
 
