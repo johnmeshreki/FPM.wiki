@@ -34,15 +34,15 @@ starting at L111: % reorder LED indices based on illumination NA
 
 the order of LED is changed, for ex: original_index==128 becomes new_index==5 after reordering!
 
-9. Keep track of changes to one image (index==128):
+#9. Keep track of changes to one image (index==128):
 
-a- after crop/patch (the 344x344), image is just cropped and index is the same!
+## a- after crop/patch (the 344x344), image is just cropped and index is the same!
 
-b- after reordering according to NA, index is changed however image is still the same (the cropped one from previous step)
+## b- after reordering according to NA, index is changed however image is still the same (the cropped one from previous step)
 
-c- after BKG subtraction (called denoising), i.e. the Ithresh_reorder, index and image are the same as previous step
+## c- after BKG subtraction (called denoising), i.e. the Ithresh_reorder, index and image are the same as previous step
 
-d- the images given as input to the AlterMin function look as expected!
+**d- the images given as input to the AlterMin function look as expected!**
 
  
 
