@@ -6,6 +6,8 @@
 
 - image is formed at Object plane at at angle with the optical axis (vector dd makes an angle theta_h with optical axis!)
 
+**Checks:**
+
 1. check input parameters in test_setup() to be same as txt file with data, they match! (done!)
 2. display img in for loop over images (after sorting), checked m=128, looks same as input (done!)
 3. change Bkg threshold to what was commented out, nothing changed (done!)
