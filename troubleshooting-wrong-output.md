@@ -34,7 +34,7 @@ starting at L111: % reorder LED indices based on illumination NA
 
 the order of LED is changed, for ex: original_index==128 becomes new_index==5 after reordering!
 
-#9. Keep track of changes to one image (index==128):
+# 9. Keep track of changes to one image (index==128):
 
 ## a- after crop/patch (the 344x344), image is just cropped and index is the same!
 
