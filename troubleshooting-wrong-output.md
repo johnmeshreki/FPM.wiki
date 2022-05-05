@@ -1,3 +1,11 @@
+**General notes:**
+
+- positions of the 293 Sequential LEDs are read from 32x32 vertically (they correspond to an ellipse).
+
+- Distances and angles are measured w.r.t. centre of images
+
+- image is formed at Object plane at at angle with the optical axis (vector dd makes an angle theta_h with optical axis!)
+
 1. check input parameters in test_setup() to be same as txt file with data, they match! (done!)
 2. display img in for loop over images (after sorting), checked m=128, looks same as input (done!)
 3. change Bkg threshold to what was commented out, nothing changed (done!)
