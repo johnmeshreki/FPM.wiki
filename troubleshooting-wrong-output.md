@@ -5,7 +5,11 @@
 5. change input to "Tian14_ResTarget", error is still huge ~1e7 and stops after 6 iterations
 6. change input to "Tian15_inVitroHeLa", error is still huge ~2e7 and did not converge after 10 iterations
 7. define processing ROI: Np = 344; increasing it to (1024 (bottom) or 2048(top)) while nstart = [100,100] increases the crop/batch size & gives a brighter structure of the image I(:,:,128) 
-<img width="522" alt="Screenshot 2022-05-04 at 16 02 28" src="https://user-images.githubusercontent.com/44359186/166697952-781deb46-7d06-4c5f-abe9-78d0b626fcca.png">
-<img width="522" alt="Screenshot 2022-05-04 at 16 05 23" src="https://user-images.githubusercontent.com/44359186/166698517-b13563f2-aab6-4e3c-bb45-f3683ba10457.png">
+
+**default**
+<img width="754" alt="Screenshot 2022-05-05 at 14 24 02" src="https://user-images.githubusercontent.com/44359186/166922271-05898469-7c7c-4c96-af40-11bda9a8380c.png">
+
+**increased**
+<img width="754" alt="Screenshot 2022-05-05 at 14 22 57" src="https://user-images.githubusercontent.com/44359186/166922053-000a5799-5068-45af-a325-471c41e319fa.png">
 
 error however is still huge!
