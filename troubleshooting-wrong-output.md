@@ -46,5 +46,12 @@ c- after BKG subtraction (called denoising), i.e. the Ithresh_reorder, index and
 + d- the image given as input to the AlterMin function look as expected!
 ```
 
+# not resolved yet
+
+```diff
+- Fourier/real options are reversed!
+- error is huge -> problem with convergence 
+- units in FD
+```
  
 
