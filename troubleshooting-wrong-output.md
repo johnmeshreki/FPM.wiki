@@ -1,6 +1,6 @@
 **General notes:**
 
-- positions of the 293 Sequential LEDs are read from 32x32 vertically (they correspond to an ellipse).
+- positions of the 293 Sequential LEDs are read from 32x32 vertically (they correspond to a circle).
 
 - Distances and angles are measured w.r.t. centre of images
 
