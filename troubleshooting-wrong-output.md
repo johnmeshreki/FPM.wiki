@@ -39,7 +39,7 @@ starting at L111: % reorder LED indices based on illumination NA
 for ex: for stained stomach samples, original_index==128 becomes new_index==5 after reordering!
 
 ```diff
-+ the order of LED is sorted according to the NA where it is shown at the FD in the right fig
++ the order of LED is sorted according to the NA where it is shown at the FD in the right fig for the 293 LEDs
 + the left fig shows the 32x32 LED arrays
 ```
 
