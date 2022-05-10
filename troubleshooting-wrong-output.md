@@ -14,7 +14,12 @@
 4. uncomment start L100 in main.m , nothing changed(done!)
 5. change input to "Tian14_ResTarget", error is still huge ~1e7 and stops after 6 iterations
 6. change input to "Tian15_inVitroHeLa", error is still huge ~2e7 and did not converge after 10 iterations
-# 7. define processing ROI: Np = 344 (top figure); increasing it, e.g. to 2048(bottom figure), increases the cropping size, shown is stained dog stomach I(:,:,128). nstart = [100,100] defines the coordinates to do the cropping.
+# 7. define processing ROI: Np = 344 (top figure); 
+```diff
++ increasing it, e.g. to 2048(bottom figure), increases the cropping size, shown is stained dog stomach I(:,:,128). 
++ nstart = [100,100] defines the coordinates to do the cropping.
+```
+
 
 **default**
 
@@ -32,7 +37,11 @@
 
 starting at L111: % reorder LED indices based on illumination NA
 
-- the order of LED is changed, for ex: original_index==128 becomes new_index==5 after reordering!
+```diff
++ the order of LED is changed and it is at the FD (at Object plane) for ex: original_index==128 becomes new_index==5 after reordering!
+```
+
+<img width="1124" alt="Screenshot 2022-05-09 at 15 18 11" src="https://user-images.githubusercontent.com/44359186/167594168-6fa53848-bbd5-49bd-8b96-acaea19c61cb.png">
 
 # 9. Keep track of changes to one image (index==128):
 
@@ -43,7 +52,7 @@ b- after reordering according to NA, index is changed however image is still the
 c- after BKG subtraction (called denoising), i.e. the Ithresh_reorder, index and image are the same as previous step
 
 ```diff
-+ d- the image given as input to the AlterMin function look as expected!
++ d- the image given as input to the AlterMin function looks as expected!
 ```
 
 # not resolved yet
