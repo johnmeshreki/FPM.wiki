@@ -53,6 +53,8 @@ b- after reordering according to NA, index is changed however image is still the
 
 c- after BKG subtraction (called denoising), i.e. the Ithresh_reorder, index and image are the same as previous step
 
+# 10. tested opts.poscalibrate ='sa';'ge'; it takes really long time even for the 1st iteration
+
 ```diff
 + d- the image given as input to the AlterMin function looks as expected!
 ```
