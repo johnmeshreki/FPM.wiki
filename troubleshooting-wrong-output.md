@@ -63,7 +63,7 @@ c- after BKG subtraction (called denoising), i.e. the Ithresh_reorder, index and
 - Fourier/real options are reversed!
 - error is huge -> problem with convergence 
 - units in FD
-- In L.84 of USAF_Parameter.m, ncent = [1080,1280]; this is flipped with the input data 
+- In L.84 of USAF_Parameter.m, ncent = [1080,1280]; this is flipped with the input data 2560x2160
 ```
  
 
