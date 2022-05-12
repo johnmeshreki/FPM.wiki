@@ -57,7 +57,7 @@ c- after BKG subtraction (called denoising), i.e. the Ithresh_reorder, index and
 + d- the image given as input to the AlterMin function looks as expected!
 ```
 
-10. tested opts.poscalibrate ='sa';'ge'; it takes really long time even for the 1st iteration
+10. tested opts.poscalibrate ='sa';'ge'; it takes really long time even for the 1st iteration and gives lots of warnings -> need more investigation.
 
 
 # not resolved yet
