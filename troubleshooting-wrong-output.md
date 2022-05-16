@@ -59,12 +59,14 @@ c- after BKG subtraction (called denoising), i.e. the Ithresh_reorder, index and
 
 10. tested opts.poscalibrate ='sa';'ge'; it takes really long time even for the 1st iteration and gives lots of warnings -> need more investigation.
 
-
-# not resolved yet
+# Issues
 
 ```diff
+- not resolved yet
+! WIP
+********************
 - Fourier/real options are reversed!
-- error is huge -> problem with convergence 
+! error is huge -> problem with convergence 
 - units in FD
 - Image dim are reversed! In L.84 of USAF_Parameter.m, ncent = [1080,1280]; this is flipped w.r.t. the input data 2560x2160. However they are also flipped in L.47 of main.m, so whole thing is consistently flipped, I guess/hope
 ! many quantities (in USAF_Parameter.m: e.g. FoV, m, etc) use Np which is a single integer while the image size is not symmetric. The single k-vector is to keep the output patch image size not too large.
@@ -72,7 +74,17 @@ c- after BKG subtraction (called denoising), i.e. the Ithresh_reorder, index and
  
 # WIP
 
-# Fixing Np to be 2D
+# Extending Np to be 2D
 - At first attempt to fix Np, reconstructed O looks fine but P (a complex double) has many large values of intensities. When using imshow(abs(P)) it looks like a pupil which is slightly darker from the left side. 
 - The fnc GDUpdate_Multiplication_rank1() updates it, need to check its input/output of O and P to narrow down the reason for such behaviour.
+
+# Checking huge error
+- Error is defined as:
+`err2 = err2+sqrt(sum(sum((I_mea-I_est).^2)));`
+
+, where I_mea = Ithresh_reorder
+
+, I_est = sum(abs(psi0).^2,3)
+
+- When checking I_mea, there are huge values, e.g. 6.42e+03 at (1079,1480) and neighbours which the I_est can not well predict due to their high offset!
 
