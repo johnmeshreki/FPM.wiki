@@ -6,21 +6,19 @@
 
 - image is formed at Object plane at at angle with the optical axis (vector dd makes an angle theta_h with optical axis!)
 
-**Checks:**
+**Checks done:**
 
-1. check input parameters in test_setup() to be same as txt file with data, they match! (done!)
-2. display img in for loop over images (after sorting), checked m=128, looks same as input (done!)
-3. change Bkg threshold to what was commented out, nothing changed (done!)
-4. uncomment start L100 in main.m , nothing changed(done!)
-5. change input to "Tian14_ResTarget", error is still huge ~1e7 and stops after 6 iterations
-6. change input to "Tian15_inVitroHeLa", error is still huge ~2e7 and did not converge after 10 iterations
-# 7. define processing ROI: Np = 344 (top figure); 
 ```diff
-+ increasing it, e.g. to 2048(bottom figure), increases the cropping size, shown is stained dog stomach I(:,:,128). 
-+ nstart = [100,100] defines the coordinates to do the cropping.
++ 1. check input parameters in test_setup() to be same as txt file with data, they match! (done!)
++ 2. display img in for loop over images (after sorting), checked m=128, looks same as input (done!)
++ 3. change Bkg threshold to what was commented out, nothing changed (done!)
++ 4. uncomment start L100 in main.m , nothing changed(done!)
++ 5. change input to "Tian14_ResTarget", error is still huge ~1e7 and stops after 6 iterations
++ 6. change input to "Tian15_inVitroHeLa", error is still huge ~2e7 and did not converge after 10 iterations
++ 7. test different processing ROI: Np = 344 (top figure); 
++ 7a-  increasing it, e.g. to 2048(bottom figure), increases the cropping size, shown is stained dog stomach I(:,:,128). 
++ 7b-  nstart = [100,100] defines the coordinates to do the cropping.
 ```
-
-
 **default**
 
 <img width="754" alt="Screenshot 2022-05-05 at 14 24 02" src="https://user-images.githubusercontent.com/44359186/166922271-05898469-7c7c-4c96-af40-11bda9a8380c.png">
@@ -45,19 +43,19 @@ for ex: for stained stomach samples, original_index==128 becomes new_index==5 af
 
 <img width="1124" alt="Screenshot 2022-05-09 at 15 18 11" src="https://user-images.githubusercontent.com/44359186/167594168-6fa53848-bbd5-49bd-8b96-acaea19c61cb.png">
 
-# 9. Keep track of changes to one image (index==128):
-
-a- after crop/patch (the 344x344), image is just cropped and index is the same!
-
-b- after reordering according to NA, index is changed however image is still the same (the cropped one from previous step)
-
-c- after BKG subtraction (called denoising), i.e. the Ithresh_reorder, index and image are the same as previous step
-
 ```diff
-+ d- the image given as input to the AlterMin function looks as expected!
-```
++ 9. Keep track of changes to one image (index==128):
 
-10. tested opts.poscalibrate ='sa';'ge'; it takes really long time even for the 1st iteration and gives lots of warnings -> need more investigation.
++ 9a- after crop/patch (the 344x344), image is just cropped and index is the same!
+
++ 9b- after reordering according to NA, index is changed however image is still the same (the cropped one from previous step)
+
++ 9c- after BKG subtraction (called denoising), i.e. the Ithresh_reorder, index and image are the same as previous step
+
++ 9d- the image given as input to the AlterMin function looks as expected!
+
++ 10. tested opts.poscalibrate ='sa';'ge'; it takes really long time even for the 1st iteration and gives lots of warnings -> need more investigation.
+```
 
 # Issues
 
