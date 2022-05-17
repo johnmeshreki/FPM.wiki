@@ -55,6 +55,17 @@ for ex: for stained stomach samples, original_index==128 becomes new_index==5 af
 + 9d- the image given as input to the AlterMin function looks as expected!
 
 + 10. tested opts.poscalibrate ='sa';'ge'; it takes really long time even for the 1st iteration and gives lots of warnings -> need more investigation.
+
++ 11. Checking huge error
++ 11a- Error is defined as: `err2 = err2+sqrt(sum(sum((I_mea-I_est).^2)));`
+
++, where I_mea = Ithresh_reorder
+
++ , I_est = sum(abs(psi0).^2,3)
+
++ 11b- When checking I_mea, there are huge values, e.g. 6.42e+03 at (1079,1480) and neighbours which the I_est can not well predict due to their high offset!
++ 11c- Therefore error is confirmed to come from the measured data (not the estimated!) and for the moment it is not important to fix.
+
 ```
 
 # Issues
@@ -75,14 +86,3 @@ for ex: for stained stomach samples, original_index==128 becomes new_index==5 af
 # Extending Np to be 2D
 - At first attempt to fix Np, reconstructed O looks fine but P (a complex double) has many large values of intensities. When using imshow(abs(P)) it looks like a pupil which is slightly darker from the left side. 
 - The fnc GDUpdate_Multiplication_rank1() updates it, need to check its input/output of O and P to narrow down the reason for such behaviour.
-
-# Checking huge error
-- Error is defined as:
-`err2 = err2+sqrt(sum(sum((I_mea-I_est).^2)));`
-
-, where I_mea = Ithresh_reorder
-
-, I_est = sum(abs(psi0).^2,3)
-
-- When checking I_mea, there are huge values, e.g. 6.42e+03 at (1079,1480) and neighbours which the I_est can not well predict due to their high offset!
-
