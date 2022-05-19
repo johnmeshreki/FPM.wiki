@@ -66,6 +66,10 @@ for ex: for stained stomach samples, original_index==128 becomes new_index==5 af
 + 11b- When checking I_mea, there are huge values, e.g. 6.42e+03 at (1079,1480) and neighbours which the I_est can not well predict due to their high offset!
 + 11c- Therefore error is confirmed to come from the measured data (not the estimated!) and for the moment it is not important to fix.
 
++ 12- Fourier/real options look as if they are reversed!
+
++ 12a- actually these options are only for potting O in a correct way; meaning if 'real' then just plot the field, however, if 'fourier' then apply inverse Fourier transform and then plot, that's it. 
+
 ```
 
 # Issues
@@ -74,7 +78,6 @@ for ex: for stained stomach samples, original_index==128 becomes new_index==5 af
 - not resolved yet
 ! WIP
 ********************
-- Fourier/real options are reversed! 
 - units in FD
 - Image dim are reversed! In L.84 of USAF_Parameter.m, ncent = [1080,1280]; this is flipped w.r.t. the input data 2560x2160. However they are also flipped in L.47 of main.m, so whole thing is consistently flipped, I guess/hope
 ! many quantities (in USAF_Parameter.m: e.g. FoV, m, etc) use Np which is a single integer while the image size is not symmetric. The single k-vector is to keep the output patch image size not too large.
