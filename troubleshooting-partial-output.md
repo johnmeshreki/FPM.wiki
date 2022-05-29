@@ -29,14 +29,13 @@
 
 - error is still huge!
 
-# 8. LED indices:
+```diff
++ 8. LED indices:
 
 starting at L111: % reorder LED indices based on illumination NA
 for ex: for stained stomach samples, original_index==128 becomes new_index==5 after reordering!
-
-```diff
-+ the order of LED is sorted according to the NA where it is shown at the FD in the right fig for the 293 LEDs
-+ the left fig shows the 32x32 LED arrays
++ 8a- the order of LED is sorted according to the NA where it is shown at the FD in the right fig for the 293 LEDs
++ 8b- the left fig shows the 32x32 LED arrays
 ```
 
 <img width="1124" alt="Screenshot 2022-05-09 at 15 18 11" src="https://user-images.githubusercontent.com/44359186/167594168-6fa53848-bbd5-49bd-8b96-acaea19c61cb.png">
